@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sneha N | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f6f9;
+            color: #1f2933;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            color: white;
+            padding: 80px 20px;
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            font-weight: 700;
+        }
+
+        .hero-text p {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: 300;
+        }
+
+        .hero img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            margin-top: 20px;
+        }
+
+        .btn-container {
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-right: 10px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-bottom: 20px;
+            color: #0f172a;
+            border-bottom: 2px solid #2563eb;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .tech-list span {
+            display: inline-block;
+            background: #e2e8f0;
+            padding: 6px 12px;
+            margin: 5px 5px 0 0;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        footer {
+            background: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        @media(max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero img {
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Sneha N</h1>
+            <p>Full Stack Developer | Computer Vision Enthusiast</p>
+            <div class="btn-container">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+        </div>
+        <img src="profile.jpg" alt="Sneha N">
+    </div>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science undergraduate at the College of Engineering Trivandrum 
+        with hands-on experience in full-stack development and computer vision.
+        I focus on building scalable, user-centric applications that solve real-world problems 
+        with clarity and efficiency.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card tech-list">
+        <strong>Languages:</strong><br>
+        <span>C</span><span>Java</span><span>Python</span>
+        <span>SQL</span><span>JavaScript</span><br><br>
+        <strong>Frameworks:</strong><br>
+        <span>OpenCV</span><span>TensorFlow</span><span>MediaPipe</span><br><br>
+        <strong>Database & Tools:</strong><br>
+        <span>MySQL</span><span>GitHub</span><span>VS Code</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Signapse – Sign Language Messaging Platform</h3>
+        <p>
+            Developed an accessibility-focused platform using Python, OpenCV, and TensorFlow 
+            to translate sign language gestures into readable text and enable two-way communication.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Client Management Dashboard</h3>
+        <p>
+            Built a structured web application using PHP and MySQL to manage clients, services, 
+            invoices, and reporting through relational database design.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Smart Baby Cradle Monitor</h3>
+        <p>
+            Designed a sensor-integrated monitoring system using Embedded C and GSM modules 
+            to send automated SMS alerts for real-time baby safety tracking.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: snehacvr02@gmail.com</p>
+    <p>LinkedIn: linkedin.com/in/sneha-n-aa066525a</p>
+    <p>GitHub: github.com/Sneha-N2</p>
+</section>
+
+<footer>
+    © 2026 Sneha N | All Rights Reserved
+</footer>
+
+</body>
+</html>
